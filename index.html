@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jamie McMurtry — Aspiring Roblox Developer</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#111827;color:#f9fafb}
+main{max-width:760px;margin:0 auto;padding:48px 22px 64px}
+.eyebrow{color:#f87171;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:52px;line-height:1.02;margin:10px 0} h2{margin-top:42px}
+p{color:#d1d5db;font-size:18px;line-height:1.6}
+.card{background:#1f2937;border:1px solid #374151;border-radius:18px;padding:24px;margin-top:22px}
+a.btn{display:inline-block;background:#dc2626;color:white;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:999px;margin:6px 8px 6px 0}
+a.btn.alt{background:#f9fafb;color:#111827}
+label{display:block;margin:16px 0 6px;font-weight:650}
+input,textarea{width:100%;box-sizing:border-box;padding:13px;border-radius:10px;border:1px solid #4b5563;background:#111827;color:white;font:inherit}
+button{margin-top:18px;background:#dc2626;color:white;border:0;font-weight:750;padding:14px 22px;border-radius:999px;font-size:16px;cursor:pointer}
+.small{font-size:14px;color:#9ca3af}
+</style></head><body><main>
+<div class="eyebrow">New Orleans, Louisiana</div>
+<h1>Jamie McMurtry</h1>
+<p>High school student at Grace King High School and aspiring Roblox developer, building real projects and learning by shipping them.</p>
+<p>
+<a class="btn" href="jamie-mcmurtry-resume.pdf" download>Download my resume (PDF)</a>
+<a class="btn alt" href="https://github.com/jamiemcmurtry693/roblox-developer-calling-card">See my GitHub project</a>
+</p>
+<section class="card"><h2 style="margin-top:0">What I've built</h2>
+<p><strong>Personal Calling Card Website</strong> — my first live one-page site, published with its code in a public GitHub repo.</p>
+<p><strong>My 2026 — Year in Review</strong> — a one-page recap of my first year building, entered in Handshake's Year in Review Challenge.</p>
+<p class="small">Handshake AI Project Builder badge earned December 2026.</p></section>
+<section class="card"><h2 style="margin-top:0">Contact me</h2>
+<form id="contact">
+<label for="name">Your name</label><input id="name" required autocomplete="name">
+<label for="email">Your email</label><input id="email" type="email" required autocomplete="email">
+<label for="message">Message</label><textarea id="message" rows="5" required></textarea>
+<button type="submit">Send message</button>
+<p class="small">This opens your email app with the message ready to send to jamiemcmurtry693@gmail.com.</p>
+</form></section>
+</main>
+<script>
+document.getElementById('contact').addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=document.getElementById('name').value, em=document.getElementById('email').value, m=document.getElementById('message').value;
+ var subject=encodeURIComponent('Message for Jamie McMurtry from '+n);
+ var body=encodeURIComponent(m+'\n\nFrom: '+n+' ('+em+')');
+ window.location.href='mailto:jamiemcmurtry693@gmail.com?subject='+subject+'&body='+body;
+});
+</script></body></html>
